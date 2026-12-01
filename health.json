@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-11-30T02:36:05.692Z",
+  "checkedAt": "2026-12-01T09:49:55.210Z",
   "sites": {
     "https://shooter-mfal.onrender.com/": {
       "state": "bad",
       "status": 503,
       "label": "503",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 42KB +640px"
+      "thumbDetail": "1280×720 · 10KB +640px"
     },
     "https://wordgame-kol6.onrender.com/": {
       "state": "ok",
@@ -20,14 +20,14 @@
       "status": 503,
       "label": "503",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 46KB +640px"
+      "thumbDetail": "1280×720 · 10KB +640px"
     },
     "https://psb0118.github.io/stock-market/": {
       "state": "ok",
       "status": 200,
       "label": "200",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 39KB +640px"
+      "thumbDetail": "1280×720 · 50KB +640px"
     },
     "https://sites.google.com/changshin.ms.kr/mushroom": {
       "state": "ok",
@@ -48,7 +48,7 @@
       "status": 200,
       "label": "200",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 40KB +640px"
+      "thumbDetail": "1280×720 · 39KB +640px"
     },
     "https://sites.google.com/changshin.ms.kr/yoo": {
       "state": "ok",
@@ -62,14 +62,14 @@
       "status": 200,
       "label": "200",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 40KB +640px"
+      "thumbDetail": "1280×720 · 41KB +640px"
     },
     "https://sites.google.com/changshin.ms.kr/changshin-is-goat": {
       "state": "ok",
       "status": 200,
       "label": "200",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 17KB +640px"
+      "thumbDetail": "1280×720 · 24KB +640px"
     },
     "https://sites.google.com/changshin.ms.kr/neon-space-shooter": {
       "state": "ok",
@@ -83,14 +83,14 @@
       "status": 200,
       "label": "200",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 37KB +640px"
+      "thumbDetail": "1280×720 · 40KB +640px"
     },
     "https://github.com/psb0118/shooter": {
       "state": "ok",
       "status": 200,
       "label": "200",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 64KB +640px"
+      "thumbDetail": "1280×720 · 70KB +640px"
     }
   }
 }
