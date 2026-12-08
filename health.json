@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T02:25:26.603Z",
+  "checkedAt": "2026-12-08T07:03:41.146Z",
   "sites": {
     "https://shooter-mfal.onrender.com/": {
       "state": "bad",
@@ -48,7 +48,7 @@
       "status": 200,
       "label": "200",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 39KB +640px"
+      "thumbDetail": "1280×720 · 40KB +640px"
     },
     "https://sites.google.com/changshin.ms.kr/yoo": {
       "state": "ok",
@@ -76,7 +76,7 @@
       "status": 200,
       "label": "200",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 21KB +640px"
+      "thumbDetail": "1280×720 · 22KB +640px"
     },
     "https://26024-cmyk.github.io/-/": {
       "state": "ok",
@@ -90,7 +90,7 @@
       "status": 200,
       "label": "200",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 70KB +640px"
+      "thumbDetail": "1280×720 · 71KB +640px"
     }
   }
 }
