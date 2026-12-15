@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T09:27:28.674Z",
+  "checkedAt": "2026-12-15T15:21:26.538Z",
   "sites": {
     "https://shooter-mfal.onrender.com/": {
       "state": "bad",
@@ -76,7 +76,7 @@
       "status": 200,
       "label": "200",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 22KB +640px"
+      "thumbDetail": "1280×720 · 21KB +640px"
     },
     "https://26024-cmyk.github.io/-/": {
       "state": "ok",
