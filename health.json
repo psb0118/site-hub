@@ -1,17 +1,17 @@
 {
-  "checkedAt": "2026-12-18T00:23:08.358Z",
+  "checkedAt": "2026-12-19T00:15:22.645Z",
   "sites": {
     "https://shooter-mfal.onrender.com/": {
-      "state": "bad",
-      "status": 503,
-      "label": "503",
+      "state": "warn",
+      "status": 429,
+      "label": "429",
       "thumb": "ok",
       "thumbDetail": "1280×720 · 10KB +640px"
     },
     "https://wordgame-kol6.onrender.com/": {
-      "state": "ok",
-      "status": 200,
-      "label": "200",
+      "state": "bad",
+      "status": 503,
+      "label": "503",
       "thumb": "ok",
       "thumbDetail": "1280×720 · 40KB +640px"
     },
