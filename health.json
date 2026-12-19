@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-19T00:15:22.645Z",
+  "checkedAt": "2026-12-19T23:49:09.195Z",
   "sites": {
     "https://shooter-mfal.onrender.com/": {
-      "state": "warn",
-      "status": 429,
-      "label": "429",
+      "state": "bad",
+      "status": 503,
+      "label": "503",
       "thumb": "ok",
       "thumbDetail": "1280×720 · 10KB +640px"
     },
