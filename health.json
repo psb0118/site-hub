@@ -1,19 +1,19 @@
 {
-  "checkedAt": "2026-12-21T00:19:48.857Z",
+  "checkedAt": "2026-12-22T02:37:37.765Z",
   "sites": {
     "https://shooter-mfal.onrender.com/": {
       "state": "bad",
       "status": 503,
       "label": "503",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 10KB +640px"
+      "thumbDetail": "1280×720 · 3KB +640px"
     },
     "https://wordgame-kol6.onrender.com/": {
       "state": "bad",
       "status": 503,
       "label": "503",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 40KB +640px"
+      "thumbDetail": "1280×720 · 10KB +640px"
     },
     "https://silence-g1fe.onrender.com/": {
       "state": "bad",
@@ -76,7 +76,7 @@
       "status": 200,
       "label": "200",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 21KB +640px"
+      "thumbDetail": "1280×720 · 22KB +640px"
     },
     "https://26024-cmyk.github.io/-/": {
       "state": "ok",
@@ -90,7 +90,7 @@
       "status": 200,
       "label": "200",
       "thumb": "ok",
-      "thumbDetail": "1280×720 · 71KB +640px"
+      "thumbDetail": "1280×720 · 70KB +640px"
     }
   }
 }
