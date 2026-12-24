@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-23T01:13:24.508Z",
+  "checkedAt": "2026-12-24T01:18:57.753Z",
   "sites": {
     "https://shooter-mfal.onrender.com/": {
-      "state": "bad",
-      "status": 503,
-      "label": "503",
+      "state": "warn",
+      "status": 429,
+      "label": "429",
       "thumb": "ok",
       "thumbDetail": "1280×720 · 3KB +640px"
     },
@@ -16,9 +16,9 @@
       "thumbDetail": "1280×720 · 10KB +640px"
     },
     "https://silence-g1fe.onrender.com/": {
-      "state": "bad",
-      "status": 503,
-      "label": "503",
+      "state": "warn",
+      "status": 429,
+      "label": "429",
       "thumb": "ok",
       "thumbDetail": "1280×720 · 10KB +640px"
     },
